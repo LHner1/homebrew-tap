@@ -1,6 +1,6 @@
 cask "claude-bar" do
-  version "1.1.0"
-  sha256 "9608de27c05cfc27faff512bf561243af040959a1251ba22825a089c21075412"
+  version "1.1.1"
+  sha256 "e7d66c74cc520b51b8bf953c3fcaf96ce55532ea74e265b03849954ebe51ca99"
 
   url "https://github.com/LHner1/claude-bar/releases/download/v#{version}/ClaudeBar.zip"
   name "ClaudeBar"
